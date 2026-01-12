@@ -1,0 +1,1 @@
+my inspirations for this menu was a mix of minecraft and terraria. terraria because is a hefty menu with tones of sub menu along with great detailing and style. minecraft because its simple, easy and easy design with not to many sub menus and easy to look at and easy to navigate.
